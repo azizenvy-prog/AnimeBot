@@ -10,10 +10,10 @@ from aiogram.utils.keyboard import InlineKeyboardBuilder
 from database import db
 
 logging.basicConfig(level=logging.INFO)
-BOT_TOKEN = os.getenv("BOT_TOKEN")
-MAIN_CH = int(os.getenv("MAIN_CHANNEL_ID", 0))
-ADMIN_USER = os.getenv("ADMIN_USERNAME", "@admin")
-ADMINS = [int(x) for x in os.getenv("ADMIN_IDS", "").split(",") if x.strip().isdigit()]
+BOT_TOKEN = os.getenv("9220002256:AAHZDxJ-ZY3rGYCEYMZdS-40qBO_cZ0w1nw")
+MAIN_CH = int(os.getenv("-1006051512652", 0))
+ADMIN_USER = os.getenv("@eennvvyyy1", "@admin")
+ADMINS = [int(x) for x in os.getenv("6239550580", "").split(",") if x.strip().isdigit()]
 
 class Form(StatesGroup):
     m_vid, m_code, m_title, m_desc, m_genre, m_year, m_qual = [State() for _ in range(7)]
