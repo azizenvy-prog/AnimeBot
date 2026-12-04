@@ -1,11 +1,12 @@
-import os, random, asyncpg
+import random, asyncpg
 
 class Database:
     def __init__(self):
         self.pool = None
 
     async def connect(self):
-        self.pool = await asyncpg.create_pool(os.getenv("postgresql://neondb_owner:npg_5dE8aSlwkgDv@ep-patient-pine-bda1f7n5-pooler.c-8.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require"))
+        url = "postgresql://neondb_owner:npg_5dE8aSlwkgDv@ep-patient-pine-bda1f7n5-pooler.c-8.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require".split("?")[0]
+        self.pool = await asyncpg.create_pool(url, ssl="require")
         async with self.pool.acquire() as c:
             await c.execute("""
                 CREATE TABLE IF NOT EXISTS users (user_id BIGINT PRIMARY KEY, joined_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
