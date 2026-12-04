@@ -10,7 +10,7 @@ from aiogram.utils.keyboard import InlineKeyboardBuilder
 from database import db
 
 logging.basicConfig(level=logging.INFO)
-BOT_TOKEN = os.getenv("9220002256:AAHZDxJ-ZY3rGYCEYMZdS-40qBO_cZ0w1nw")
+BOT_TOKEN = os.getenv("9220002256:AAE079x9B7OGhRnYRwm7P-rOX9o8Ec1DqXE")
 MAIN_CH = int(os.getenv("-1006051512652", 0))
 ADMIN_USER = os.getenv("@eennvvyyy1", "@admin")
 ADMINS = [int(x) for x in os.getenv("6239550580", "").split(",") if x.strip().isdigit()]
